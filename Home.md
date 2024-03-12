@@ -16,4 +16,18 @@ Nos deux héros partent de peu : une connaissance quasi inexistante en informati
 
 Imaginez : vous êtes nouveau à l'UQAC, et les seuls indices pour trouver votre chemin sont des flèches mystérieuses et des panneaux plus énigmatiques que les hiéroglyphes égyptiens. C'est là que **UQAC Explorer** entre en scène! Finis les retards en cours parce que vous vous êtes retrouvé dans le département de biologie alors que vous cherchiez la salle informatique. Notre application de réalité augmentée transforme votre smartphone en une boussole magique, vous guidant à travers les couloirs avec des indications plus claires que jamais.
 
-Alors, si vous aussi, vous en avez assez de tourner en rond, rejoignez Tom et Clara dans cette aventure épique. Ensemble, explorons les confins inexplorés de l'UQAC, sans jamais perdre le Nord (ou du moins, en essayant). **UQAC Explorer** : parce que l'aventure, c'est d'arriver à l'heure en cours (et de trouver la salle du premier coup)!
+### 🛠️ Contributions Passées : Notre Odyssée Technique
+
+Ah, le voyage jusqu'ici a été aussi sinueux que les couloirs de l'UQAC que nous tentons de dompter. Voici un résumé de nos exploits et mésaventures, dignes d'une épopée grecque... ou presque.
+
+- **La Saga Unity** : Comme tout bon récit épique, notre aventure a commencé par un grand défi. Installer Unity. Pas une, ni deux, mais trois fois! Pourquoi, demandez-vous? Eh bien, il semble que nos versions d'Unity voulaient vivre leur propre aventure, se perdant dans les méandres des mises à jour et des bugs. Résultat? Un bel exercice de patience et de persévérance, avec une pincée de "mais pourquoi ça marche pas?!".
+
+- **L'Attente Interminable** : Si vous pensiez que patienter pour le bus était long, essayez d'installer Unity et ses amis les modules. C'est un peu comme attendre que le ketchup sorte de la bouteille : on sait que ça va arriver, mais quand? Une éternité plus tard, nous avons réussi. Victoire!
+
+- **L'Expédition des Modules** : Armés de notre détermination et d'un guide d'installation long comme le bras, nous avons installé les modules nécessaires pour que notre tablette devienne la fenêtre magique vers notre réalité augmentée. Encore une fois, la patience fut notre meilleur allié (et un peu de café, beaucoup de café).
+
+- **Le Couloir Fantôme** : Notre première grande victoire fut la modélisation à l'échelle d'un couloir de l'UQAC. Un exploit qui nous a donné l'impression d'être les Christophe Colomb de l'université, découvrant de nouveaux mondes. Sauf que notre monde est virtuel, et il n'y a pas de risque de scurvy.
+
+- **L'Art de la Détection d'Image** : Enfin, nous avons dompté la bête sauvage de la détection d'image. Notre application ne se contente plus de nous montrer joliment le chemin; elle reconnaît maintenant les marqueurs que nous avons placés avec autant de soin qu'un écureuil cache ses noisettes.
+
+Chacune de ces étapes a été une aventure en soi, jalonnée de rires (parfois nerveux), de découragements fugaces, et surtout, d'une tonne d'apprentissages. Suivez-nous pour la suite de cette épopée, car dans l'univers d'**UQAC Explorer**, chaque jour est une nouvelle aventure (et un nouveau bug à corriger).
