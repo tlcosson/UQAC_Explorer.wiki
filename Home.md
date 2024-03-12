@@ -30,4 +30,16 @@ Ah, le voyage jusqu'ici a été aussi sinueux que les couloirs de l'UQAC que nou
 
 - **L'Art de la Détection d'Image** : Enfin, nous avons dompté la bête sauvage de la détection d'image. Notre application ne se contente plus de nous montrer joliment le chemin; elle reconnaît maintenant les marqueurs que nous avons placés avec autant de soin qu'un écureuil cache ses noisettes.
 
-Chacune de ces étapes a été une aventure en soi, jalonnée de rires (parfois nerveux), de découragements fugaces, et surtout, d'une tonne d'apprentissages. Suivez-nous pour la suite de cette épopée, car dans l'univers d'**UQAC Explorer**, chaque jour est une nouvelle aventure (et un nouveau bug à corriger).
+### 🌟 Futures Contributions : Cartographier l'Inconnu
+
+Notre quête n'est pas encore terminée, loin de là. Après avoir bravé les défis de l'installation et de la première modélisation, voici les territoires inexplorés que nous comptons conquérir dans les prochains chapitres de notre saga **UQAC Explorer**.
+
+- **L'Épopée d'un Étage Complet** : Après le triomphe du couloir, notre prochain exploit consistera à modéliser un étage complet de l'université. Un défi de taille, comparable à la construction de la Tour de Babel, mais avec moins de confusion linguistique et plus de clics.
+
+- **Le Mystère des Numéros de Porte** : Qu'y a-t-il dans un numéro de porte? Tout, si vous essayez de ne pas vous perdre! Nous allons entraîner notre application à devenir une véritable Sherlock Holmes de la réalité augmentée, capable de détecter les numéros de porte et de révéler leurs secrets.
+
+- **L'Algorithme du Labyrinthe** : Tout comme Thésée suivant son fil d'Ariane, nous développerons un système de calcul d'itinéraires qui guidera nos utilisateurs à travers le labyrinthe des couloirs. Sauf que notre monstre, c'est la confusion, et notre arme, l'algorithme.
+
+- **Les Flèches Magiques** : Enfin, nous ferons apparaître des indications visuelles pour diriger nos utilisateurs. Imaginez des flèches lumineuses flottant dans l'air, comme par magie, vous montrant le chemin. Moins envahissantes que des lutins criards et certainement plus utiles, ces indications seront le Saint Graal de la navigation intérieure.
+
+Rejoignez-nous dans cette aventure, où chaque jour est une étape vers la réalisation de notre vision. Avec **UQAC Explorer**, le futur de la navigation en réalité augmentée s'écrit aujourd'hui, un couloir à la fois!
