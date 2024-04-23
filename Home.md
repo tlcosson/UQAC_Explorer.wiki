@@ -43,3 +43,20 @@ Notre quête n'est pas encore terminée, loin de là. Après avoir bravé les d�
 - **Les Flèches Magiques** : Enfin, nous ferons apparaître des indications visuelles pour diriger nos utilisateurs. Imaginez des flèches lumineuses flottant dans l'air, comme par magie, vous montrant le chemin. Moins envahissantes que des lutins criards et certainement plus utiles, ces indications seront le Saint Graal de la navigation intérieure.
 
 Rejoignez-nous dans cette aventure, où chaque jour est une étape vers la réalisation de notre vision. Avec **UQAC Explorer**, le futur de la navigation en réalité augmentée s'écrit aujourd'hui, un couloir à la fois!
+
+### 🛠️ Caractéristiques et fonctionnalités​
+
+- **Système de reconnaissance de numéros de salle : 
+Utilisation de la vision par ordinateur pour identifier et lire les numéros de salle affichés sur les portes.​
+Capacité à scanner plusieurs images​
+
+- **Navigation et orientation en temps réel :​
+Affichage de flèches directionnelles et d'indications au sol en réalité augmentée pour guider l'utilisateur vers sa destination.​
+Mise à jour dynamique du chemin en fonction de la position actuelle de l'utilisateur et de sa destination.​
+
+- **Interface utilisateur en réalité augmentée:​
+Interface épurée et intuitive affichant les informations essentielles : direction actuelle, distance à parcourir.​
+Possibilité de chercher sa destination via un menu en réalité augmentée.​
+
+- **Interaction utilisateur :​
+Scannage des numéros de salle par la caméra du téléphone pour initier la navigation.​
